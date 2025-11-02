@@ -1,0 +1,10 @@
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (1, 2000, 1, '2023-11-19', 1000, '病人状况比较糟糕，需要住院3天。照顾下。', NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (2, -1, 0, NULL, -1, NULL, NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (3, -1, 0, NULL, -1, NULL, NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (4, -1, 0, NULL, -1, NULL, NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (5, -1, 0, NULL, -1, NULL, NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (6, -1, 0, NULL, -1, NULL, NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (7, -1, 0, NULL, -1, NULL, NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (8, -1, 0, NULL, -1, NULL, NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (9, -1, 0, NULL, -1, NULL, NULL);
+INSERT INTO `bed` (`b_id`, `p_id`, `b_state`, `b_start`, `d_id`, `b_reason`, `version`) VALUES (10, -1, 0, NULL, -1, NULL, NULL);

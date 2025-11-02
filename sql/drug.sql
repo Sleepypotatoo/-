@@ -1,0 +1,16 @@
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (1, '青霉素', 23.00, 11, '国家医药局', '袋');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (2, '苯唑西林', 11.00, 28, '国家医药局', '盒');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (3, '氨苄西林', 13.00, 51, '国家医药局', '盒');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (4, '哌拉西林', 2.00, 7, '国家医药局', '盒');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (5, '阿莫西林', 13.00, 20, '国家医药局', '盒');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (6, '头孢唑林', 3.00, 32, '国家医药局', '盒');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (7, '头孢氨苄', 4.00, 43, '国家医药局', '盒');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (8, '头孢呋辛', 8.00, 54, '国家医药局', '盒');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (9, '阿米卡星', 5.00, 54, '国家医药局', '袋');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (10, '庆大霉素', 7.00, 63, '国家医药局', '袋');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (11, '红霉素', 6.00, 75, '国家医药局', '袋');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (12, '阿奇霉素', 54.00, 52, '国家医药局', '袋');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (13, '克林霉素', 65.00, 21, '国家医药局', '袋');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (14, '复方磺胺甲噁唑', 76.00, 54, '国家医药局', '袋');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (15, '诺氟沙星', 65.00, 33, '国家医药局', '袋');
+INSERT INTO `drug` (`dr_id`, `dr_name`, `dr_price`, `dr_number`, `dr_publisher`, `dr_unit`) VALUES (16, '左氧氟沙星', 76.00, 43, '国家医药局', '袋');
